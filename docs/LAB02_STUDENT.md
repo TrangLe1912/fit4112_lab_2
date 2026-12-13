@@ -4,6 +4,12 @@
 **Tiền đề:** Biết basket 0/1 và support, confidence, lift ở Lab 1.  
 **Hình thức:** Cá nhân; làm việc với 2 notebook; không cần Papermill, Streamlit, lập trình thuật toán từ đầu.
 
+> **Buổi 3 · CNTT 18-11 (`FIT-18-11`):** Đây là **Lab 2 – FP-Growth và so sánh với Apriori**. Repo này là nguồn học liệu; bài làm nộp vào repo riêng đã cấp trong organization của lớp.
+
+## Chuẩn bị
+
+Nhận lời mời GitHub rồi clone repo riêng `fit4112-lab02-<MSV>` trong `FIT-18-11`. Xem [cách clone và kiểm tra `origin`](../README.md#3-chuẩn-bị-môi-trường). Không dùng repo mẫu làm nơi nộp.
+
 ## Kết quả học tập
 
 1. Chạy FP-Growth và tạo luật kết hợp.
@@ -50,7 +56,8 @@
 
 - Hai file `.ipynb` có output/nhận xét.
 - `LAB02_REPORT.md` (hoặc PDF) tối đa khoảng 2 trang theo mẫu [REPORT_TEMPLATE.md](REPORT_TEMPLATE.md).
-- Có thể nộp repo cá nhân chứa notebook và báo cáo. Không commit `.venv/`, dữ liệu thật lớn hoặc `data/processed/`.
+- Commit các notebook và báo cáo được yêu cầu, push vào **chính repo đã cấp** rồi mở GitHub để kiểm tra commit và tệp đã lên. Nếu không thấy repo hoặc không push được, kiểm tra đúng tài khoản GitHub và trạng thái lời mời trước.
+- Không commit `.venv/`, dữ liệu thật lớn hoặc `data/processed/`.
 
 ## Nâng cao – tự chọn
 
