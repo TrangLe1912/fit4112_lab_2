@@ -5,6 +5,8 @@
 
 > Phiên bản sinh viên, phát triển từ [shopping_cart_advanced_analysis](https://github.com/TrangLe1912/shopping_cart_advanced_analysis). Lab 2 tiếp nối [FIT4112 Lab 1](https://github.com/TrangLe1912/fit4112_lab_1): đã biết basket 0/1, support, confidence, lift và Apriori.
 
+> **Buổi 3 · CNTT 18-11 (`FIT-18-11`):** Đây là **Lab 2 – FP-Growth và so sánh với Apriori**. Repo này là nguồn học liệu; bài làm nộp vào repo riêng đã cấp trong organization của lớp.
+
 ## 1. Học xong lab, sinh viên làm được gì?
 
 1. Giải thích FP-Growth khai phá tập mục phổ biến khác Apriori ở cách xử lý tìm kiếm (không yêu cầu tự cài FP-tree).
@@ -40,9 +42,13 @@ fit4112_lab_2/
 
 Yêu cầu Python **3.11 hoặc 3.12**.
 
+1. Đăng nhập GitHub bằng tài khoản đã đăng ký với lớp và **chấp nhận lời mời** vào repo của mình.
+2. Mở repo riêng `fit4112-lab02-<MSV>` trong `FIT-18-11`, chọn **Code → HTTPS** và sao chép URL. Dùng URL đó để clone; **không clone repo nguồn `TrangLe1912/…` để làm bài nộp**.
+3. Vào thư mục vừa clone và chạy `git remote -v`. Cả URL fetch và push của `origin` phải trỏ về **repo của mình** trong organization lớp. Nếu đã làm trong bản clone nhầm, hãy clone repo riêng rồi chép **chỉ** notebook và báo cáo đã làm sang đó, không chép thư mục `.git`.
+
+Tạo môi trường ảo từ thư mục gốc của repo riêng vừa clone:
+
 ```bash
-git clone https://github.com/TrangLe1912/fit4112_lab_2.git
-cd fit4112_lab_2
 python -m venv .venv
 ```
 
@@ -81,6 +87,8 @@ Chi tiết ở [phiếu thực hành và rubric](docs/LAB02_STUDENT.md). Tóm t�
 - So sánh `MIN_SUPPORT = 0.10` và `0.20` (trên demo) và nêu nhận xét.
 - Giải thích 2 luật, đề xuất 1 cách bán kèm/trưng bày, nêu một hạn chế.
 - Báo cáo ngắn theo [mẫu](docs/REPORT_TEMPLATE.md).
+
+Commit các notebook và báo cáo được yêu cầu, push vào **chính repo đã cấp** rồi mở GitHub để kiểm tra commit và tệp đã lên. Nếu không thấy repo hoặc không push được, kiểm tra đúng tài khoản GitHub và trạng thái lời mời trước.
 
 **Nâng cao tự chọn:** kiểm tra trên basket lớn hơn từ dữ liệu Online Retail, khảo sát độ nhạy thời gian và bộ nhớ hoặc nghiên cứu cấu trúc FP-tree. Không cần cho điểm tối đa.
 
